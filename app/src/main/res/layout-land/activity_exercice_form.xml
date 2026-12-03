@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="@dimen/margin_default">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="@dimen/margin_default"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+        <EditText
+            android:id="@+id/et_ex_nom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_ex_nom"
+            android:importantForAutofill="no"
+            android:inputType="textCapSentences"
+            android:minHeight="@dimen/touch_min" />
+        <EditText
+            android:id="@+id/et_series"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_series"
+            android:importantForAutofill="no"
+            android:inputType="number"
+            android:minHeight="@dimen/touch_min" />
+        <EditText
+            android:id="@+id/et_reps"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_reps"
+            android:importantForAutofill="no"
+            android:inputType="number"
+            android:minHeight="@dimen/touch_min" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+        <EditText
+            android:id="@+id/et_poids"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_poids"
+            android:importantForAutofill="no"
+            android:inputType="numberDecimal"
+            android:minHeight="@dimen/touch_min" />
+        <EditText
+            android:id="@+id/et_duree"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/hint_duree"
+            android:importantForAutofill="no"
+            android:inputType="number"
+            android:minHeight="@dimen/touch_min" />
+        <Button
+            android:id="@+id/btn_ex_save"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/margin_default"
+            android:minHeight="@dimen/touch_min"
+            android:text="@string/action_save" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

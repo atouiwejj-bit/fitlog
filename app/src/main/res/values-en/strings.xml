@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FitLog</string>
+
+    <string name="title_login">Sign in</string>
+    <string name="title_home">Home</string>
+    <string name="title_seances">My workouts</string>
+    <string name="title_new_seance">New workout</string>
+    <string name="title_edit_seance">Edit workout</string>
+    <string name="title_detail">Workout</string>
+    <string name="title_new_exercice">New exercise</string>
+    <string name="title_edit_exercice">Edit exercise</string>
+
+    <string name="login_title">Sign in to FitLog</string>
+    <string name="hint_username">Username</string>
+    <string name="hint_password">Password</string>
+    <string name="chk_remember">Remember me</string>
+    <string name="btn_login">Sign in</string>
+    <string name="error_required">Required field</string>
+    <string name="error_password_short">At least 4 characters</string>
+
+    <string name="home_welcome">Welcome, %1$s</string>
+    <string name="default_user">athlete</string>
+    <string name="btn_seances">My workouts</string>
+    <string name="btn_contact">Contact support</string>
+    <string name="btn_locate">Find a gym</string>
+    <string name="btn_share_app">Share the app</string>
+    <string name="btn_logout">Sign out</string>
+    <string name="switch_dark">Dark mode</string>
+    <string name="contact_subject">FitLog: question</string>
+    <string name="map_query">gym</string>
+    <string name="share_app_text">I track my workouts with FitLog, a simple and free workout logbook!</string>
+    <string name="share_app_chooser">Share FitLog</string>
+
+    <string name="empty_seances">No workouts yet.\nTap + to create one.</string>
+    <string name="empty_search">No workout matches your search.</string>
+    <string name="empty_exercices">No exercises.\nAdd one below.</string>
+
+    <string name="hint_nom">Workout name</string>
+    <string name="hint_notes">Notes (optional)</string>
+    <string name="hint_ex_nom">Exercise name</string>
+    <string name="hint_series">Sets (1 to 20)</string>
+    <string name="hint_reps">Reps (1 to 100)</string>
+    <string name="hint_poids">Weight in kg (0 to 500, empty = bodyweight)</string>
+    <string name="hint_duree">Duration in minutes (1 to 180)</string>
+    <string name="search_hint">Search a workout</string>
+
+    <string name="action_save">Save</string>
+    <string name="action_add">Add a workout</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_share">Share</string>
+    <string name="action_calendar">Calendar</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_add_exercice">Add an exercise</string>
+    <string name="action_search">Search</string>
+
+    <string name="cd_delete_seance">Delete workout</string>
+    <string name="cd_delete_exercice">Delete exercise</string>
+
+    <string name="dialog_delete_title">Delete workout?</string>
+    <string name="dialog_delete_message">\"%1$s\" and all its exercises will be deleted.</string>
+    <string name="dialog_delete_ex_title">Delete exercise?</string>
+    <string name="dialog_delete_ex_message">\"%1$s\" will be deleted.</string>
+
+    <string name="error_nom_required">Name is required</string>
+    <string name="error_range">Enter a value between %1$d and %2$d</string>
+    <string name="error_no_app">No app available for this action</string>
+
+    <string name="volume_total">Total volume: %1$s kg</string>
+    <string name="duree_total">Total duration: %1$d min</string>
+    <string name="exercice_detail">%1$d × %2$d · %3$s kg · %4$d min</string>
+
+    <string name="share_chooser">Share workout</string>
+    <string name="share_subject">FitLog: %1$s</string>
+    <string name="share_header">Workout \"%1$s\" (%2$s)</string>
+    <string name="share_line">• %1$s: %2$d × %3$d at %4$s kg (%5$d min)</string>
+    <string name="share_no_exercices">No exercises recorded.</string>
+    <string name="share_totals">Total volume: %1$s kg · Duration: %2$d min</string>
+    <string name="share_signature">— %1$s, via FitLog</string>
+
+    <string name="sort_date">Sort by date (newest first)</string>
+    <string name="sort_name">Sort by name (A to Z)</string>
+</resources>
